@@ -4,7 +4,7 @@ Pollen shares your TemeCMS site's content to social networks: when an item is pu
 
 By Krafty Sprouts Media, LLC. Package `krafty-sprouts/pollen`, plugin code `pollen`. Needs Teme 1.0 or later.
 
-> **Where this stands.** Pollen 1.0.0 is being built one feature at a time and is **not finished**. Today it shares a newly published item to a Telegram channel through background jobs, with a template per network, retries, and shares held while a channel needs signing in again. You **can't yet add a channel from the admin**: Pollen's own screens come next. Facebook Pages, X and LinkedIn, the editor panel and notices follow. [ROADMAP.md](ROADMAP.md) says exactly where each stands.
+> **Where this stands.** Pollen 1.0.0 is an **early release and not ready for everyday use**. In code, it shares a newly published item to a Telegram channel through background jobs, with a template per network, retries, and shares held while a channel needs signing in again. You **can't yet add a channel from the admin**, so installing it doesn't let you share anything yet. Pollen's own screens come next. Facebook Pages, X and LinkedIn, the editor panel and notices follow. [ROADMAP.md](ROADMAP.md) says exactly where each stands.
 
 ## What Pollen does
 
@@ -14,11 +14,11 @@ By Krafty Sprouts Media, LLC. Package `krafty-sprouts/pollen`, plugin code `poll
 - **Respects the writer.** A writer can turn sharing off for one item.
 - **Sends only where you tell it.** Pollen talks only to the networks of the channels you connect, through Teme's outbound door, which lists every host. It tracks no readers.
 
-Planned for 1.0.0: Facebook Pages, X and LinkedIn channels; Pollen's screens for channels and the log with a re-send; a panel in the editor to choose channels and edit the text per network; and notices when a channel needs connecting again. Later versions: re-sharing older items (1.1), a planner and composer (1.2), AI captions, image copies, and hooks for other plugins (1.3), then more networks a group at a time.
+Planned next: Facebook Pages, X and LinkedIn channels; Pollen's screens for channels and the log with a re-send; a panel in the editor to choose channels and edit the text per network; and notices when a channel needs connecting again. Later versions: re-sharing older items (1.1), a planner and composer (1.2), AI captions, image copies, and hooks for other plugins (1.3), then more networks a group at a time.
 
 ## Install
 
-Pollen isn't published yet. To try it, put its folder where your Teme site can load it:
+Until its screens are built, Pollen is mainly of use to developers. Install it from **Plugins › Add plugin** once Teme's directory lists it, or from its folder:
 
 1. In your site's `.env`, add the folder's absolute path to `TEME_PLUGIN_PATHS` (separate several with commas).
 2. Run `php artisan migrate`, then start the scheduler and a queue worker (`php artisan schedule:work` and `php artisan queue:work`). Pollen's jobs and its minute-by-minute pass don't run without them.

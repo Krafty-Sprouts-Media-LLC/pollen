@@ -1,8 +1,10 @@
 # Changelog
 
-Each version's changes, newest first. Pollen follows semantic versioning. The 1.0.0 entry is being filled in as each step of [ROADMAP.md](ROADMAP.md) is finished; it is not released yet.
+Each version's changes, newest first. Pollen follows semantic versioning.
 
-## 1.0.0 (in progress)
+## 1.0.0 (2026-12-30)
+
+An early release: the sharing engine, without screens. A channel can't be added from the admin yet, so a site owner can't share with it.
 
 ### Added
 
@@ -17,10 +19,10 @@ Each version's changes, newest first. Pollen follows semantic versioning. The 1.
 - Items whose writers turn sharing off aren't shared.
 - Tests for each of these on Teme's testing kit, with outside networks faked.
 
-### Still to do in 1.0.0
+### Not built yet
 
 Pollen's screens (channels, the log with re-send), sign-in with the owner's own app for Facebook Pages, X and LinkedIn, the editor panel, and notices. See ROADMAP.md.
 
-### Not in 1.0.0
+### Planned for later versions
 
 Re-sharing older items (1.1), the planner and composer (1.2), AI captions, image copies, the watermark and hooks for other plugins (1.3), and more networks, a group at a time.
