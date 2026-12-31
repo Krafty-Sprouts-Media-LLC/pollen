@@ -2,6 +2,10 @@
 
 Each version's changes, newest first. Pollen follows semantic versioning.
 
+## 1.0.1 (2027-01-01)
+
+- Ready for Teme 5. It works on earlier versions as before.
+
 ## 1.0.0 (2026-12-30)
 
 An early release: the sharing engine, without screens. A channel can't be added from the admin yet, so a site owner can't share with it.

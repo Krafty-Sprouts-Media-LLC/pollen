@@ -4,9 +4,9 @@
     "code": "pollen",
     "label": "Pollen",
     "description": "Shares your content to social networks when it is published. It sends only to the channels you connect, and tracks no readers.",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "requires": {
-        "teme": "^1.0"
+        "teme": "^1.0 || ^2.0"
     },
     "plugin": "KraftySprouts\\Pollen\\Pollen",
     "capabilities": ["content.read", "people.read", "http", "jobs"],
